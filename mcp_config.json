@@ -3,7 +3,7 @@
         "postgres-railway": {
             "command": "node",
             "args": [
-                "/Users/luisvaleriano/Documents/Projects/MCP/mcp-postgres-server/dist/index.js"
+                "/Ruta_base/index.js"
             ],
             "env": {
                 "DATABASE_URL": "postgresql://postgres:url"
